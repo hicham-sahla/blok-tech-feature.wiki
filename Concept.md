@@ -24,7 +24,7 @@ Gebruikers kunnen in de app elkaars foto/ profiel liken. Wanneer de gebruikers a
 Gebruikers kunnen elkaar contacten doormiddel van een message chat achtige feature zoals whatsapp
 
 
-****Gekozen feature
+**Gekozen feature**
 De gebruiker moet een on boardings proces door lopen om aan te geven wat voor huisdieren hij leuk vindt hij kan hier bij kiezen uit:
 Honden
 Katten
