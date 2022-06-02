@@ -39,3 +39,11 @@ De gebruiker kan kiezen welke huisdier categorieën hij fijn vindt.
 * Vervolgens word de feed van de gebruiker gefilterd op de geselecteerde categorie.
 
 
+# Wireframes
+
+
+![Web 1920 – 1](ht
+![Web 1920 – 2](https://user-images.githubusercontent.com/45573980/171605454-6dbdc5d3-07fb-4959-8253-9575202dfd02.png)
+tps://user-images.githubusercontent.com/45573980/171605435-a55d9b24-c69e-458a-bec0-7a13f6570c71.png)
+
+
