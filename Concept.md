@@ -17,24 +17,25 @@ De gebruiker moet een on boardings proces door lopen om aan te geven wat voor hu
 Honden
 Katten
 
-De gebruiker krijg vervolgens alleen afbeeldingen/posts te zien van dezelfde categorieën
+De gebruiker krijg vervolgens afbeeldingen/posts te zien van alle categorieën
 
 Gebruikers kunnen in de app elkaars foto/ profiel liken. Wanneer de gebruikers allebei elkaars foto liken kunnen ze een match maken om samen hun honden uit te laten.
 
-Gebruikers kunnen elkaar contacten doormiddel van een message chat achtige feature zoals whatsapp
+Gebruikers kunnen elkaar contacten door middel van een message chat achtige feature zoals whatsapp
 
 
 **Gekozen feature**
 De gebruiker moet een on boardings proces door lopen om aan te geven wat voor huisdieren hij leuk vindt hij kan hier bij kiezen uit:
 Honden
 Katten
-De gebruiker krijg vervolgens alleen afbeeldingen/ posts te zien van dezelfde categorieën.
+De gebruiker krijg vervolgens afbeeldingen/ posts te zien van alle categorieën.
 
 # Requirements
 
 De gebruiker kan kiezen welke huisdier categorieën hij fijn vindt. 
-* Vervolgens ziet de gebruiker alleen eigenaren die dezelfde huisdieren delen. 
+* Vervolgens ziet de gebruiker alle eigenaren die huisdieren hebben. 
 * De gebruiker moet vervolgens een afbeelding selecteren en een eerste profiel tekst schrijven. Waarbij hij de naam van zijn huisdier schrijf en iets over ze eigen passies
+* De gebruiker ziet op de algemene user pagina alle profielen.
 * Vervolgens word de feed van de gebruiker gefilterd op de geselecteerde categorie.
-* De gebruiker ziet op een interactieve map welke profielen er in de buurt zijn.
+
 
