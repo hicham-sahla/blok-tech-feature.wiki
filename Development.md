@@ -20,6 +20,18 @@ Op een gegeven moment vond ik de structuur van het project niet duidelijk. Ik pl
 
 # API
 
-Ik heb er voor gekozen om een weather API op te halen zodat gebruikers kunnen zien op welke dagen het zonnig is om hun honden uit te laten met andere huisdier eigenare.
+Ik heb er voor gekozen om een weather API op te halen zodat gebruikers kunnen zien op welke dagen het zonnig is om hun honden uit te laten met andere huisdier eigenaren. De locatie van de API wordt gebaseerd op de data die komt uit de GEO locatie API.
 
-Verder ga ik een data API uitladen met alle steden. 
+Ik heb veel onderzoek gedaan naar gratis weather API's hierbij zag ik veel voorbeelden die gebruik maakten van Darksky. Darksy stopt na dit jaar en geeft daarom geen API keys meer uit. Vervolgens is de keuze gevallen op openweather dit is ook een gratis weather api die wat lastiger is om uit te lezen door de hoeveelheid data die je terug krijgt. 
+
+Ik heb vervolgens de code die werd gebruikt voor Darksky omgeschreven om de juiste data op te halen uit openweather API de data uit het json bestand heeft namelijk andere benamingen en parameters. 
+
+Openweather neemt normaal gesproken gebruik van een city parameter, ik heb dit omgeschreven zodat er gebruik wordt gemaakt van long en lang. Deze twee variabelen haal ik op door middel van de geo locatie API
+
+# Progressive web feature
+
+In de create user formulier heb ik een color picker verwerkt waarmee je in een mooi schema een kleur kunt uitkiezen. Wanneer JavaScript wegvalt werkt dit niet meer volledig. Ik hierom de code omgeschreven zodat er een simpel text input tevoorschijn komt wanneer JavaScript niet beschikbaar is. 
+
+Zo heb laad ik met behulp van JavaScript de color picker in nadat de DOM is ingeladen. Wanneer javascript dus niet beschikbaar is wordt de color picker niet ingeladen en komt de simpele text input veld tevoorschijn door de <noscript> tag. Ik had voorheen eerst dit proberen op te lossen doormiddel van styling maar dit werkte te omslachtig en maakte gebruik van van inline styling.
+
+
