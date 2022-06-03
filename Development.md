@@ -36,4 +36,5 @@ Zo heb laad ik met behulp van JavaScript de color picker in nadat de DOM is inge
 
 Het idee van een progressive enhancement is dat een functie altijd zijn doel blijft bereiken ook al heeft hij niet alles tot zijn beschikking om bijvoorbeeld zo gebruikers vriendelijk mogelijk te zijn.
 
-
+# Bootstrap 5
+Uit pure nieuwsgierigheid ben ik gaan spelen met Tailwind en Bootstrap 5. Ik wou kijken hoe ik deze 2 scss frameworks kon implementeren in mijn project op zo'n uniform mogelijke manier waardoor er geen bottleneck ontstaat doordat bij elke reload alle bestanden opgehaald moeten worden van een CDN. Verder was ik bezig met instellen van een SCSS compiler en wilde ik kijken hoe ik dit kon inzetten om Bootstrap/Tailwinds variabelen om te schrijven. Buiten dit om en het gebruik van enkele classes is Bootstrap niet nodig voor een klein schalig project als dit. Ik dacht er over na om het er uit te halen, maar heb het uiteindelijk lokaal statisch weten te implementeren dus zag hier niet direct het nut van in.
