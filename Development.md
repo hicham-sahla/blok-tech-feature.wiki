@@ -32,6 +32,8 @@ Openweather neemt normaal gesproken gebruik van een city parameter, ik heb dit o
 
 In de create user formulier heb ik een color picker verwerkt waarmee je in een mooi schema een kleur kunt uitkiezen. Wanneer JavaScript wegvalt werkt dit niet meer volledig. Ik hierom de code omgeschreven zodat er een simpel text input tevoorschijn komt wanneer JavaScript niet beschikbaar is. 
 
-Zo heb laad ik met behulp van JavaScript de color picker in nadat de DOM is ingeladen. Wanneer javascript dus niet beschikbaar is wordt de color picker niet ingeladen en komt de simpele text input veld tevoorschijn door de <noscript> tag. Ik had voorheen eerst dit proberen op te lossen doormiddel van styling maar dit werkte te omslachtig en maakte gebruik van van inline styling.
+Zo heb laad ik met behulp van JavaScript de color picker in nadat de DOM is ingeladen. Wanneer javascript dus niet beschikbaar is wordt de color picker niet ingeladen en komt de simpele text input veld tevoorschijn door de <noscript> tag. Ik had voorheen eerst dit proberen op te lossen doormiddel van styling maar dit werkte te omslachtig en maakte gebruik van inline styling.
+
+Het idee van een progressive enhancement is dat een functie altijd zijn doel blijft bereiken ook al heeft hij niet alles tot zijn beschikking om bijvoorbeeld zo gebruikers vriendelijk mogelijk te zijn.
 
 
