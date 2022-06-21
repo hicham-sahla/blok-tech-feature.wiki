@@ -43,11 +43,13 @@ Uiteindelijk roep ik een fetch functie aan op de url die ik boven had aangegeven
 
 # Progressive web feature
 
-In de create user formulier heb ik een color picker verwerkt waarmee je in een mooi schema een kleur kunt uitkiezen. Wanneer JavaScript wegvalt werkt dit niet meer volledig. Ik hierom de code omgeschreven zodat er een simpel text input tevoorschijn komt wanneer JavaScript niet beschikbaar is. 
+In de create user formulier heb ik een advanced color picker verwerkt waarmee je in een mooi schema een kleur kunt uitkiezen. Wanneer JavaScript wegvalt werkt dit niet meer volledig. Ik heb hierom de code omgeschreven zodat er een simpele color picker input tevoorschijn komt wanneer JavaScript niet beschikbaar is. 
 
 Zo heb laad ik met behulp van JavaScript de color picker in nadat de DOM is ingeladen. Wanneer javascript dus niet beschikbaar is wordt de color picker niet ingeladen en komt de simpele text input veld tevoorschijn door de <noscript> tag. Ik had voorheen eerst dit proberen op te lossen doormiddel van styling maar dit werkte te omslachtig en maakte gebruik van inline styling.
 
 Het idee van een progressive enhancement is dat een functie altijd zijn doel blijft bereiken ook al heeft hij niet alles tot zijn beschikking om bijvoorbeeld zo gebruikers vriendelijk mogelijk te zijn.
+
+De advanced color picker beschikt over een transparantie slider en swatches die je kunt selecteren en maken. Ook is de userinterface meer user friendly dan de standaard color picker. Deze color picker implementeer ik doormiddel van de colorizer library. Hieronder hoe ik dit doe.
 
 # Bootstrap 5
 Uit pure nieuwsgierigheid ben ik gaan spelen met Tailwind en Bootstrap 5. Ik wou kijken hoe ik deze 2 scss frameworks kon implementeren in mijn project op zo'n uniform mogelijke manier waardoor er geen bottleneck ontstaat doordat bij elke reload alle bestanden opgehaald moeten worden van een CDN. Verder was ik bezig met instellen van een SCSS compiler en wilde ik kijken hoe ik dit kon inzetten om Bootstrap/Tailwinds variabelen om te schrijven. Buiten dit om en het gebruik van enkele classes is Bootstrap niet nodig voor een klein schalig project als dit. Ik dacht er over na om het er uit te halen, maar heb het uiteindelijk lokaal statisch weten te implementeren dus zag hier niet direct het nut van in.
