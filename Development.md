@@ -66,6 +66,13 @@ Wanneer het input veld geladen is voeg ik een class toe aan het input veld. Dit 
 Wanneer JavaScript niet beschikbaar is, toon ik een normaal color picker veld doormiddel van de noscript tag.
 
 
+Advanced Color picker
+
+![Screenshot 2022-06-21 at 21 12 57](https://user-images.githubusercontent.com/45573980/174879668-13a4d7e7-409b-4a7d-9500-2fd47f7a3097.png)
+
+Basic Color picker
+![Screenshot 2022-06-21 at 21 13 16](https://user-images.githubusercontent.com/45573980/174879678-55f31cf2-2075-40ce-a0ed-935befcff8ab.png)
+
 
 
 # Bootstrap 5
