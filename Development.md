@@ -51,5 +51,22 @@ Het idee van een progressive enhancement is dat een functie altijd zijn doel bli
 
 De advanced color picker beschikt over een transparantie slider en swatches die je kunt selecteren en maken. Ook is de userinterface meer user friendly dan de standaard color picker. Deze color picker implementeer ik doormiddel van de colorizer library. Hieronder hoe ik dit doe.
 
+![Screenshot 2022-06-21 at 20 58 08](https://user-images.githubusercontent.com/45573980/174878426-eafd39a5-a067-499a-9516-05c2fa191133.png)
+Hierboven intiliaseer ik de colorizer met enkele paramaters. Dit zijn bijvoorbeeld functies zoals de color swatches.
+
+
+![Screenshot 2022-06-21 at 20 58 21](https://user-images.githubusercontent.com/45573980/174878474-09685149-afa9-4ac2-aa3e-309053956237.png)
+Vervolgens creeër ik het input veld doormiddel van javascript. Dit input veld is een normale text veld. Dit doe ik doormiddel van Javascript zodat het veld alleen zichtbaar is als Javascript werkt anders werkt de colorizer sowieso niet. 
+
+![Screenshot 2022-06-21 at 20 58 41](https://user-images.githubusercontent.com/45573980/174878672-7390ebd3-9669-4dec-bce7-350d21f59dc1.png)
+
+Wanneer het input veld geladen is voeg ik een class toe aan het input veld. Dit doe ik pas wanneer de dom geladen is anders weet ik niet of de library al opgehaald is van de CDN. Wanneer ik dit niet doe weet colorizer niet meer welke classes er zijn.
+
+![Screenshot 2022-06-21 at 20 58 55](https://user-images.githubusercontent.com/45573980/174878860-d20ad4af-3518-4811-80cf-29abcded51db.png)
+Wanneer JavaScript niet beschikbaar is, toon ik een normaal color picker veld doormiddel van de noscript tag.
+
+
+
+
 # Bootstrap 5
 Uit pure nieuwsgierigheid ben ik gaan spelen met Tailwind en Bootstrap 5. Ik wou kijken hoe ik deze 2 scss frameworks kon implementeren in mijn project op zo'n uniform mogelijke manier waardoor er geen bottleneck ontstaat doordat bij elke reload alle bestanden opgehaald moeten worden van een CDN. Verder was ik bezig met instellen van een SCSS compiler en wilde ik kijken hoe ik dit kon inzetten om Bootstrap/Tailwinds variabelen om te schrijven. Buiten dit om en het gebruik van enkele classes is Bootstrap niet nodig voor een klein schalig project als dit. Ik dacht er over na om het er uit te halen, maar heb het uiteindelijk lokaal statisch weten te implementeren dus zag hier niet direct het nut van in.
