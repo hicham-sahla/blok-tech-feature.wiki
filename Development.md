@@ -33,12 +33,12 @@ Het idee was voornamelijk om de volledige weersverwachting van de week te tonen 
 Om het tonen van de weer gebruiksvriendelijker te maken heb ik de longtitude en latitude weggelaten. Hetzelfde geldt voor enkele andere parameters die niet interessant zijn voor de gebruiker. Wanneer de gebruiker geen JavaScript heeft aan staan plaats ik een URL in plaats van de tekst locating deze URL linkt je naar een andere website waar je het weer kunt zien van vandaag. Zo kan de gebruiker nog steeds zien wat het weer wordt.
 
 ![Screenshot 2022-06-21 at 20 21 48](https://user-images.githubusercontent.com/45573980/174871167-b0fcb285-4fcc-4dc5-a601-9883278f67da.png)
-Hierboven geef ik aan wat de URL is en met welke API Key ik toestemming heb om dit uit te laden.
+### Hierboven geef ik aan wat de URL is en met welke API Key ik toestemming heb om dit uit te laden.
 ![Screenshot 2022-06-21 at 20 22 12](https://user-images.githubusercontent.com/45573980/174871262-ca96aec0-f71d-4908-99d1-a1fa60c6c350.png)
-Vervolgens gebruik de standaard geolocatie API van de browser om te achterhalen welke lat en long de gebruiker zit. Dit ga ik vervolgens gebruiken om de stad te bepalen waar de gebruiker zich bevind.
+### Vervolgens gebruik de standaard geolocatie API van de browser om te achterhalen welke lat en long de gebruiker zit. Dit ga ik vervolgens gebruiken om de stad te bepalen waar de gebruiker zich bevind.
 
 ![Screenshot 2022-06-21 at 20 21 55](https://user-images.githubusercontent.com/45573980/174871424-cc5cf016-7f24-444a-bdba-d8c609e508eb.png)
-Uiteindelijk roep ik een fetch functie aan op de URL die ik boven had aangegeven hierbij voeg ik de geolocatie toe die de gebruiker had aangegeven door toestemming te geven. Wat ik vervolgens terug krijg is een JSON list met alle parameters en waardes over het weer van die dag.
+### Uiteindelijk roep ik een fetch functie aan op de URL die ik boven had aangegeven hierbij voeg ik de geolocatie toe die de gebruiker had aangegeven door toestemming te geven. Wat ik vervolgens terug krijg is een JSON list met alle parameters en waardes over het weer van die dag.
 
 
 # Progressive web feature
@@ -52,39 +52,39 @@ Het idee van een progressive enhancement is dat een functie altijd zijn doel bli
 De advanced color picker beschikt over een transparantie slider en swatches die je kunt selecteren en maken. Ook is de userinterface meer user friendly dan de standaard color picker. Deze color picker implementeer ik doormiddel van de colorizer library. Hieronder hoe ik dit doe.
 
 ![Screenshot 2022-06-21 at 20 58 08](https://user-images.githubusercontent.com/45573980/174878426-eafd39a5-a067-499a-9516-05c2fa191133.png)
-Hierboven intiliaseer ik de colorizer met enkele paramaters. Dit zijn bijvoorbeeld functies zoals de color swatches.
+### Hierboven intiliaseer ik de colorizer met enkele paramaters. Dit zijn bijvoorbeeld functies zoals de color swatches.
 
 
 ![Screenshot 2022-06-21 at 20 58 21](https://user-images.githubusercontent.com/45573980/174878474-09685149-afa9-4ac2-aa3e-309053956237.png)
-Vervolgens creeër ik het input veld doormiddel van javascript. Dit input veld is een normale text veld. Dit doe ik doormiddel van Javascript zodat het veld alleen zichtbaar is als Javascript werkt anders werkt de colorizer sowieso niet. 
+### Vervolgens creeër ik het input veld doormiddel van javascript. Dit input veld is een normale text veld. Dit doe ik doormiddel van Javascript zodat het veld alleen zichtbaar is als Javascript werkt anders werkt de colorizer sowieso niet. 
 
 ![Screenshot 2022-06-21 at 20 58 41](https://user-images.githubusercontent.com/45573980/174878672-7390ebd3-9669-4dec-bce7-350d21f59dc1.png)
 
-Wanneer het input veld geladen is voeg ik een class toe aan het input veld. Dit doe ik pas wanneer de dom geladen is anders weet ik niet of de library al opgehaald is van de CDN. Wanneer ik dit niet doe weet colorizer niet meer welke classes er zijn.
+### Wanneer het input veld geladen is voeg ik een class toe aan het input veld. Dit doe ik pas wanneer de dom geladen is anders weet ik niet of de library al opgehaald is van de CDN. Wanneer ik dit niet doe weet colorizer niet meer welke classes er zijn.
 
 ![Screenshot 2022-06-21 at 20 58 55](https://user-images.githubusercontent.com/45573980/174878860-d20ad4af-3518-4811-80cf-29abcded51db.png)
-Wanneer JavaScript niet beschikbaar is, toon ik een normaal color picker veld doormiddel van de noscript tag.
+### Wanneer JavaScript niet beschikbaar is, toon ik een normaal color picker veld doormiddel van de noscript tag.
 
 
-Advanced Color picker
+### Advanced Color picker
 
 ![Screenshot 2022-06-21 at 21 12 57](https://user-images.githubusercontent.com/45573980/174879668-13a4d7e7-409b-4a7d-9500-2fd47f7a3097.png)
 
-Basic Color picker
+### Basic Color picker
 ![Screenshot 2022-06-21 at 21 13 16](https://user-images.githubusercontent.com/45573980/174879678-55f31cf2-2075-40ce-a0ed-935befcff8ab.png)
 
-# GULP Extra voor herkansing!
+# GULP
 
 Momenteel gebruik een SASS compiler om me SCSS te vertalen naar CSS. Voor me herkansing heb ik er ook tijd ingestoken om een betere manier te zoek om dit uit te voeren. Hiervoor gebruik ik nu GULP. Met Gulp compile ik niet alleen de SCSS code naar css maar verklein ik het ook direct oftewel minifyen. Minifyen zorgt er voor dat een bestand op een efficientere format opgeslagen wordt. Zodat het makkelijker te verwerken is voor de browser. 
 
 ![Screenshot 2022-06-21 at 21 16 31](https://user-images.githubusercontent.com/45573980/174880246-2c523648-9842-4244-835d-3b13f5be1ab0.png)
-Dit zijn alle gulp dependecies die ik gebruik om SCSS te compilen en vervolgens te verkleinen
+### Dit zijn alle gulp dependecies die ik gebruik om SCSS te compilen en vervolgens te verkleinen
 ![Screenshot 2022-06-21 at 21 16 35](https://user-images.githubusercontent.com/45573980/174880263-efed1023-3636-4619-a7d9-0e453601f72d.png)
-Met deze functie verklein ik alle SCSS bestanden eerst naar css. Vervolgens plaats ik deze bestanden in de dist folder.
+### Met deze functie verklein ik alle SCSS bestanden eerst naar css. Vervolgens plaats ik deze bestanden in de dist folder.
 ![Screenshot 2022-06-21 at 21 16 42](https://user-images.githubusercontent.com/45573980/174880284-8a8c96fc-561a-401b-82aa-ef5c825848fa.png)
-Met uglify minify ik de main.css bestand naar main.min.css bestand. Dit is kleiner en beter efficienter leesbaar voor de browser
+### Met uglify minify ik de main.css bestand naar main.min.css bestand. Dit is kleiner en beter efficienter leesbaar voor de browser
 ![Screenshot 2022-06-21 at 21 16 47](https://user-images.githubusercontent.com/45573980/174880298-875f8d7f-acbf-477f-88ab-0e418622d078.png)
-Vervolgens zet ik een watcher die er op let wanneer er wijzigingen worden toegevoegd aan de scss bestanden zodat gulp opnieuw compiled om alles te vertalen en te verkleinen.
+### Vervolgens zet ik een watcher die er op let wanneer er wijzigingen worden toegevoegd aan de scss bestanden zodat gulp opnieuw compiled om alles te vertalen en te verkleinen.
 
 
 # Bootstrap 5
