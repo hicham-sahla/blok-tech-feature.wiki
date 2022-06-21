@@ -26,7 +26,20 @@ Ik heb veel onderzoek gedaan naar gratis weather API's hierbij zag ik veel voorb
 
 Ik heb vervolgens de code die werd gebruikt voor Darksky omgeschreven om de juiste data op te halen uit openweather API de data uit het json bestand heeft namelijk andere benamingen en parameters. 
 
-Openweather neemt normaal gesproken gebruik van een city parameter, ik heb dit omgeschreven zodat er gebruik wordt gemaakt van long en lang. Deze twee variabelen haal ik op door middel van de geo locatie API
+Openweather neemt normaal gesproken gebruik van een city parameter, ik heb dit omgeschreven zodat er gebruik wordt gemaakt van long en lang. Deze twee variabelen haal ik op door middel van de geo locatie API.
+
+Het idee was voornamelijk om de volledige weerverwachting van de week te tonen zodat je er rekening bij kon houden op welke dagen je bijvoorbeeld je hond wilt uitlaten met andere huisdier eigenaren. Om dit mogelijk te maken heb ik meerdere guides opgezocht en de documentatie van openweather door gespitst. jammer genoeg bleek dit te lastig waardoor ik de keuze moest maken om alleen maar de huidige dag te tonen. In plaats van de hele week. 
+
+Om het tonen van de weer gebruiksvriendelijker te maken heb ik de longtitude en latitude weggelaten. Hetzelfde geldt voor enkele andere parameters die niet interessant zijn voor de gebruiker. Wanneer de gebruiker geen javascript heeft aan staan plaats ik een url in plaats van de tekst locating deze url linkt je naar een andere website waar je het weer kunt zien van vandaag. Zo kan de gebruiker nog steeds zien wat het weer wordt.
+
+![Screenshot 2022-06-21 at 20 21 48](https://user-images.githubusercontent.com/45573980/174871167-b0fcb285-4fcc-4dc5-a601-9883278f67da.png)
+Hierboven geef ik aan wat de url is en met welke API key ik toestemming heb om dit uit te laden.
+![Screenshot 2022-06-21 at 20 22 12](https://user-images.githubusercontent.com/45573980/174871262-ca96aec0-f71d-4908-99d1-a1fa60c6c350.png)
+Vervolgens gebruik de standaard geolocatie api van de browser om te achterhalen welke lat en long de gebruiker zit. Dit ga ik vervolgens gebruiken om de stad te bepalen waar de gebruiker zich bevind.
+
+![Screenshot 2022-06-21 at 20 21 55](https://user-images.githubusercontent.com/45573980/174871424-cc5cf016-7f24-444a-bdba-d8c609e508eb.png)
+Uiteindelijk roep ik een fetch functie aan op de url die ik boven had aangegeven hierbij voeg ik de geolocatie toe die de gebruiker had aangegeven door toestemming te geven. Wat ik vervolgens terug krijg is een JSON list met alle parameters en waardes over het weer van die dag.
+
 
 # Progressive web feature
 
