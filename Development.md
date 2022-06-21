@@ -86,6 +86,9 @@ Momenteel gebruik een SASS compiler om me SCSS te vertalen naar CSS. Voor me her
 ![Screenshot 2022-06-21 at 21 16 47](https://user-images.githubusercontent.com/45573980/174880298-875f8d7f-acbf-477f-88ab-0e418622d078.png)
 ### Vervolgens zet ik een watcher die er op let wanneer er wijzigingen worden toegevoegd aan de scss bestanden zodat gulp opnieuw compiled om alles te vertalen en te verkleinen.
 
+#### voorbeeld minifyd bestand 
+
+![Screenshot 2022-06-21 at 21 35 42](https://user-images.githubusercontent.com/45573980/174883393-fb6627d6-3cda-41be-bf6a-7687bf0bc25b.png)
 
 # Bootstrap 5
 Uit pure nieuwsgierigheid ben ik gaan spelen met Tailwind en Bootstrap 5. Ik wou kijken hoe ik deze 2 scss frameworks kon implementeren in mijn project op zo'n uniform mogelijke manier waardoor er geen bottleneck ontstaat doordat bij elke reload alle bestanden opgehaald moeten worden van een CDN. Verder was ik bezig met instellen van een SCSS compiler en wilde ik kijken hoe ik dit kon inzetten om Bootstrap/Tailwinds variabelen om te schrijven. Buiten dit om en het gebruik van enkele classes is Bootstrap niet nodig voor een klein schalig project als dit. Ik dacht er over na om het er uit te halen, maar heb het uiteindelijk lokaal statisch weten te implementeren dus zag hier niet direct het nut van in.
