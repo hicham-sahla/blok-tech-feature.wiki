@@ -9,4 +9,4 @@ Petmatching is een tool waarmee je andere dierenliefhebbers kunt vinden. Dit pro
 * MongoDB
 * Javascript
 * EJS
-* CSS
+* SCSS
