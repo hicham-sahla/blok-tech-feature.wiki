@@ -1,9 +1,5 @@
 # Tech Stack
 
-## EJS
-Ik heb er voor gekozen om EJS te gebruiken na het bekijken van meerdere template engines zoals Pug en Handlebars heb ik toch EJS gekozen.
-De reden hiervoor is dat EJS een beetje lijkt op Laravel blade waarbij je normaal html blijft schrijven tussen de functies in.
-
 ## Node
 Server side draait de applicatie op Node. Hierbij wordt alleen gebruik gemaakt van JavaScript
 
