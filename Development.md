@@ -76,6 +76,9 @@ De advanced color picker beschikt over een transparantie slider en swatches die 
 
 ### Basic Color picker
 ![Screenshot 2022-06-21 at 21 13 16](https://user-images.githubusercontent.com/45573980/174879678-55f31cf2-2075-40ce-a0ed-935befcff8ab.png)
+Ik heb onderzocht wat de browser support is voor de standaard color picker. Dit is rond de 95 procent. Ik kan er daarom van uit gaan dat de gebruiker altijd in staat zal zijn om een kleur uit te kiezen ook al is de advanced color picker niet beschikbaar.
+
+![Screenshot 2022-06-22 at 14 44 13](https://user-images.githubusercontent.com/45573980/175032075-5f63c60a-2940-415b-9549-a64fd2660c62.png)
 
 # GULP
 
