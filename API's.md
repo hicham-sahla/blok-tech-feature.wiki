@@ -61,5 +61,7 @@ GeoDB Cities is een van de meest gebruike City API's Het was ook mijn idee om hi
 
 Vervolgens is me keuze gevallen op countrystatecity API door het advies van een student assistente. Voorbeeld code was beschikbaar dus ik kon dit ook wel snel implementeren.
 
+Bron: https://www.programmableweb.com/news/11-popular-cities-apis/brief/2021/03/14
+
 
 
