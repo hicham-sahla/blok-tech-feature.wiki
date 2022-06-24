@@ -54,5 +54,12 @@ Het enige wat dan nog moet gebeuren is het renderen in het select field op de fr
 
 Bovenstaand een voorbeeld van hoe het er uit ziet.
 
+## Andere City API's
+Andere city API's waar ik naar heb gekeken zijn Moovit API en GeoDB Cities API. Moovit API kon ik niet gebruiken doordat ze alleen Nederlandse Provincie's aanbieden maar geen steden. Verder vond ik hun documentatie onduidelijk het werd te veel een DIY functie er waren niet zo veel guides beschikbaar online.
+
+GeoDB Cities is een van de meest gebruike City API's Het was ook mijn idee om hier gebruik van te maken er zijn namelijk genoeg tutorials beschikbaar en de documentatie zat goed in elkaar met meerdere voorbeelden. De reden dat ik dit niet heb gebruikt is omdat het aanvragen van een API key tot wel een week kan duren. Ik heb hier geen tijd voor.
+
+Vervolgens is me keuze gevallen op countrystatecity API door het advies van een student assistente. Voorbeeld code was beschikbaar dus ik kon dit ook wel snel implementeren.
+
 
 
