@@ -50,8 +50,10 @@ Ik heb onderzocht wat de browser support is voor de standaard color picker. Dit 
 ## Vergelijking andere Color pickers
 
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Colorizer | Pickr | JSColor
 | :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Lightweight   | Lightweight | Zwaarder dan de andere heeft jQuery nodig |
+| Support voor alle browser     | Geen support voor oudere browser      | Support voor alle browsers |
+| Moet geinitialized worden met parameters op maat aanpasbaar   | Complete color picker geen transparantie slider en swatches | hetzelfde als colorizer maar heeft jQuery nodig en werkt dus iets omslachtig in het project |
+
 
