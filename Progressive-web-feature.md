@@ -50,12 +50,8 @@ Ik heb onderzocht wat de browser support is voor de standaard color picker. Dit 
 ## Vergelijking andere Color pickers
 
 
--- | --
-De syntax is goed leesbaar | Heeft een volledig eigen syntax | De documentatie is moeilijk begrijpbaar
--- | --
-Je kan templates hergebruiken in andere programma's | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
--- | --
-Snelle template engine | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
--- | --
-De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
