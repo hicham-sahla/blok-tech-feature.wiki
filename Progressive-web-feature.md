@@ -32,7 +32,9 @@ Wanneer JavaScript niet beschikbaar is, toon ik een normaal color picker veld do
 Advanced Color picker
 ***
 
-![Screenshot 2022-06-21 at 21 12 57](https://user-images.githubusercontent.com/45573980/174879668-13a4d7e7-409b-4a7d-9500-2fd47f7a3097.png)
+![Screenshot 2022-06-21 at 21 12 57](
+***
+https://user-images.githubusercontent.com/45573980/174879668-13a4d7e7-409b-4a7d-9500-2fd47f7a3097.png)
 ***
 
 Basic Color picker
@@ -43,3 +45,17 @@ Ik heb onderzocht wat de browser support is voor de standaard color picker. Dit 
 ***
 
 ![Screenshot 2022-06-22 at 14 44 13](https://user-images.githubusercontent.com/45573980/175032075-5f63c60a-2940-415b-9549-a64fd2660c62.png)
+
+
+## Vergelijking andere Color pickers
+
+
+-- | --
+De syntax is goed leesbaar | Heeft een volledig eigen syntax | De documentatie is moeilijk begrijpbaar
+-- | --
+Je kan templates hergebruiken in andere programma's | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
+-- | --
+Snelle template engine | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
+-- | --
+De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar | De documentatie is moeilijk begrijpbaar
+
